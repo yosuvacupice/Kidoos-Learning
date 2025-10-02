@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kidoos Learning Website</title>
+
+    <!-- ======================= CSS ======================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ======================= FONTS ======================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Sansita&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="login_total">
+    <div class="login_container">
+        <h3>Welcome to Our Kidoos School</h3>
+        <h2>KIDOOS LOGIN PAGE</h2>
+        <div class="login_container_form">
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <div class="login_container_remember">
+                <label><input type="checkbox">Remember Me</label>
+                <a href="#">Forget Password?</a>
+            </div>
+        </div>
+        <div class="login_container_center_content">
+            <button onclick="loginOpenPopup()">SUBMIT NOW</button>
+            <h4>Don't Have Any Account? <a href="#" style="color: #077fff;">Sign Up</a></h4>
+            <h5>OR</h5>
+            <h6>Login With Social Media</h6>
+            <div class="login_center_links">
+                <i class="fa-brands fa-facebook-f" style="background-color: #3b5998;"></i>
+                <i class="fa-brands fa-twitter" style="background-color: #55acee;"></i>
+                <i class="fa-brands fa-linkedin-in" style="background-color: #007bb5;"></i>
+                <i class="fa-brands fa-instagram" style="background-color: #e4405f;"></i>
+                <i class="fa-brands fa-pinterest" style="background-color: #007bb5;"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="login_popup" id="login-popup">
+        <div class="login_popup_box">
+            <span class="login_close_btn" onclick="closePopup()">X</span>
+            <h2>Login Successfully</h2>
+        </div>
+    </div>
+
+    <!-- ======================= FOOTER ======================= -->
+    <footer>
+        <div class="footer_container">
+            <div class="footer_part_1">
+                <h2>About Kidoos</h2>
+                <p>Asserrtively develop team driven niche market is and revolutionary services re Synergistically
+                    paralle task n trisnsicly re intermediate best credibly.
+                </p>
+                <h4>+974 656566666565</h4>
+                <div>
+                    <i class="fa-solid fa-location-dot" style="color: #840794;"></i>
+                    <h5>Doha, Qatar</h5>
+                </div>
+                <div class="footer_part_1_links">
+                    <i class="fa-brands fa-facebook-f" style="background-color: #3b5998;"></i>
+                    <i class="fa-brands fa-twitter" style="background-color: #55acee;"></i>
+                    <i class="fa-brands fa-linkedin-in" style="background-color: #007bb5;"></i>
+                    <i class="fa-brands fa-instagram" style="background-color: #e4405f;"></i>
+                    <i class="fa-brands fa-pinterest" style="background-color: #007bb5;"></i>
+                </div>
+            </div>
+            <div class="footer_part_2">
+                <h2>Recent Blog Post</h2>
+                <div class="footer_part_2_card">
+                    <img src="assets/history_image.png" alt="Footer Image 1">
+                    <div>
+                        <p>When we think of school, the first things that ofte come to mind are the classrooms,
+                            textbookks, and the homework that never seems to end.
+                        </p>
+                        <h4>April 08, 2025</h4>
+                    </div>
+                </div>
+                <div class="footer_part_2_card">
+                    <img src="assets/art_image.png" alt="Footer Image 2">
+                    <div>
+                        <p>When we think of school, the first things that ofte come to mind are the classrooms,
+                            textbookks, and the homework that never seems to end.
+                        </p>
+                        <h4>April 08, 2025</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_part_3">
+                <h2>Sign Up For Open Day</h2>
+                <h3>Enter your email and get latest updates and offers subscribe us.</h3>
+                <button class="footer_btn_1">Email</button>
+                <div class="footer_btn_container">
+                    <button>SUBSCRIBE NOW!</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================= SCRIPT ======================= -->
+    <script src="script.js"></script>
+</body>
+</html>

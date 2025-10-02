@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kidoos Learning Website</title>
+
+    <!-- ======================= CSS ======================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ======================= FONTS ======================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Sansita&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- ======================= HEADER ======================= -->
+    <div class="header" id="header_top">
+        <div class="header_img">
+            <img src="assets/Logo.png" alt="Header Image">
+            <h2 id="coloring_word">Kidoos</h2>
+        </div>
+        <div class="header_links">
+            <ul>
+                <li style="color: #689F38;"><i class="fa-solid fa-user"></i><span class="header_links_hover" onclick="window.location.href = 'about.html'">ABOUT</span></li>
+                <li class="header_dropdown">
+                    <a href="#" id="classes-toggle">
+                        <img src="assets/header_classes_image.jpg" class="img_icon" alt="Classes Image"><span class="header_links_hover">CLASSES</span><i class="fa-solid fa-angle-down" id="classes-arrow"></i>
+                    </a>
+                    <ul class="dropdown-menu" id="classes-menu">
+                        <li class="dropdown_active"><a href="#">GROUP CLASSES</a></li>
+                        <li><a href="#">ONE TO ONE CLASS</a></li>
+                        <li><a href="schedule.html">CLASS SCHEDULE</a></li>
+                    </ul>
+                </li>
+                <li class="header_dropdown">
+                    <a href="#" id="blog-toggle">
+                        <div><i class="fa-solid fa-pencil"></i><span class="header_links_hover">BLOG</span><i class="fa-solid fa-angle-down" id="blog-arrow"></i></div>
+                    </a>
+                    <ul class="dropdown-menu" id="blog-menu">
+                        <li class="dropdown_active"><a href="blog.html">BLOG GRID</a></li>
+                    </ul>
+                </li>
+                <li class="header_dropdown">
+                    <a href="#" id="pages-toggle">
+                        <div><img src="assets/header_pages_image.jpg" class="img_icon" alt="Books Image"><span class="header_links_hover">PAGES</span><i id="pages-arrow" class="fa-solid fa-angle-down"></i></div>
+                    </a>
+                    <ul class="dropdown-menu" id="pages-menu">
+                        <li class="dropdown_active"><a href="staffs.html">TEACHER</a></li>
+                        <li><a href="#">ACCOUNT</a></li>
+                        <li><a href="#">EVENTS</a></li>
+                        <li><a href="#">OUR GALLERY</a></li>
+                    </ul>
+                </li>
+                <li style="color: #0707ff;"><i class="fa-solid fa-location-dot"></i><span class="header_links_hover" onclick="scrollToTarget()">CONTACT</span></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ======================= staffs.html (SECTION1) ======================= -->
+    <div class="staffs_section_1">
+        <img src="assets/staffs_section_1_image.png" alt="Staffs Section 1 Image">
+    </div>
+
+    <!-- ======================= staffs.html (SECTION2) ======================= -->
+    <div class="staffs_section_2">
+        <h3>MEET OUR STAFFS</h3>
+        <h2>OUR MOST POPULAR TEACHERS</h2>
+        <div class="staffs_section_2_container">
+            <div class="staffs_section_2_profile">
+                <img src="assets/John_image.png" alt="John">
+                <h2>John</h2>
+                <h3>Frech Teacher</h3>
+            </div>
+            <div class="staffs_section_2_profile"  onclick="window.location.href = 'details.html'">
+                <img src="assets/Joly_smith_image.png" alt="Joly Smith">
+                <h2>Joly Smith</h2>
+                <h3>Pree-kg Teacher</h3>
+            </div>
+            <div class="staffs_section_2_profile">
+                <img src="assets/Sara_image.png" alt="Sara">
+                <h2>Sara</h2>
+                <h3>English Teacher</h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================= index.html (SECTION4) ======================= -->
+    <div class="section_4_container">
+        <div class="section_4_left">
+            <h3>Our Facilities</h3>
+            <h2>EveryDay Care For Your Children</h2>
+            <p>Spend time talking, playing, or simply being with them. Even just 10-15 minutes a day of focused attention can make a huge difference.</p>
+            <div class="section_4_left_card_container">
+                <div class="section_4_left_card_container_1">
+                    <div class="section_4_left_card">
+                        <img src="assets/fun_with_games_image.jpg" alt="Fun With Games">
+                        <h3>Fun With Games</h3>
+                    </div>
+                    <div class="section_4_left_card">
+                        <img src="assets/positive_learning_image.jpg" alt="Positive Learning">
+                        <h3>Positive Learning</h3>
+                    </div>
+                    <div class="section_4_left_card">
+                        <img src="assets/colorful_classes_image.jpg" alt="Colorful Classes">
+                        <h3>Colorful Classes</h3>
+                    </div>
+                </div>
+                <div class="section_4_left_card_container_2">
+                    <div class="section_4_left_card">
+                        <img src="assets/modern_canteen_image.jpg" alt="Modern Canteen">
+                        <h3>Modern Canteen</h3>
+                    </div>
+                    <div class="section_4_left_card">
+                        <img src="assets/private_school_bus_image.jpg" alt="Private School Bus">
+                        <h3>Private School Bus</h3>
+                    </div>
+                    <div class="section_4_left_card">
+                        <img src="assets/clean_playground_img.jpg" alt="Clean Playgrounds">
+                        <h3>Clean Playgrounds</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section_4_right">
+            <img src="assets/section_4_right_image.png" alt="section_4_right_image">
+        </div>
+    </div>
+
+    <!-- ======================= index.html (SECTION6) ======================= -->
+    <div class="section_6_container">
+        <img src="assets/before_footer_image.png" alt="before_footer_image">
+    </div>
+
+    <!-- ======================= FOOTER ======================= -->
+    <footer id="target">
+        <div class="footer_container">
+            <div class="footer_part_1">
+                <h2>About Kidoos</h2>
+                <p>Asserrtively develop team driven niche market is and revolutionary services re Synergistically
+                    paralle task n trisnsicly re intermediate best credibly.
+                </p>
+                <h4>+974 656566666565</h4>
+                <div>
+                    <i class="fa-solid fa-location-dot" style="color: #840794;"></i>
+                    <h5>Doha, Qatar</h5>
+                </div>
+                <div class="footer_part_1_links">
+                    <i class="fa-brands fa-facebook-f" style="background-color: #3b5998;"></i>
+                    <i class="fa-brands fa-twitter" style="background-color: #55acee;"></i>
+                    <i class="fa-brands fa-linkedin-in" style="background-color: #007bb5;"></i>
+                    <i class="fa-brands fa-instagram" style="background-color: #e4405f;"></i>
+                    <i class="fa-brands fa-pinterest" style="background-color: #007bb5;"></i>
+                </div>
+            </div>
+            <div class="footer_part_2">
+                <h2>Recent Blog Post</h2>
+                <div class="footer_part_2_card">
+                    <img src="assets/history_image.png" alt="Footer Image 1">
+                    <div>
+                        <p>When we think of school, the first things that ofte come to mind are the classrooms,
+                            textbookks, and the homework that never seems to end.
+                        </p>
+                        <h4>April 08, 2025</h4>
+                    </div>
+                </div>
+                <div class="footer_part_2_card">
+                    <img src="assets/art_image.png" alt="Footer Image 2">
+                    <div>
+                        <p>When we think of school, the first things that ofte come to mind are the classrooms,
+                            textbookks, and the homework that never seems to end.
+                        </p>
+                        <h4>April 08, 2025</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_part_3">
+                <h2>Sign Up For Open Day</h2>
+                <h3>Enter your email and get latest updates and offers subscribe us.</h3>
+                <button class="footer_btn_1">Email</button>
+                <div class="footer_btn_container">
+                    <button>SUBSCRIBE NOW!</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================= SCRIPT ======================= -->
+    <script src="script.js"></script>
+</body>
+</html>

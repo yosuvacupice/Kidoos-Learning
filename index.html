@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kidoos Learning Website</title>
+
+    <!-- ======================= CSS ======================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ======================= FONTS ======================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Sansita&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- ======================= NAVBAR ======================= -->
+    <div class="navbar">
+        <div class="navbar_content navbar_left">
+            <ul>
+                <li><i class="fa-regular fa-clock"></i> 9:30am - 6:30pm Mon - Sun</li>
+                <li><i class="fa-solid fa-phone"></i> +974 444888899966</li>
+                <li><i class="fa-solid fa-location-dot"></i> Doha,Qatar</li>
+            </ul>
+        </div>
+        <div class="navbar_content navbar_right">
+            <ul>
+                <li><i class="fa-brands fa-x-twitter"></i></li>
+                <li><i class="fa-brands fa-facebook-messenger"></i></li>
+                <li><i class="fa-brands fa-skype"></i></li>
+                <li><i class="fa-solid fa-wifi"></i></li>
+                <li onclick="window.location.href = 'login.html'">LOGIN</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ======================= HEADER ======================= -->
+    <div class="header" id="header_top">
+        <div class="header_img">
+            <img src="assets/Logo.png" alt="Header Image">
+            <h2 id="coloring_word">Kidoos</h2>
+        </div>
+        <div class="header_links">
+            <ul>
+                <li style="color: #689F38;"><i class="fa-solid fa-user"></i><span class="header_links_hover" onclick="window.location.href = 'about.html'">ABOUT</span></li>
+                <li class="header_dropdown">
+                    <a href="#" id="classes-toggle">
+                        <img src="assets/header_classes_image.jpg" class="img_icon" alt="Classes Image"><span class="header_links_hover">CLASSES</span><i class="fa-solid fa-angle-down" id="classes-arrow"></i>
+                    </a>
+                    <ul class="dropdown-menu" id="classes-menu">
+                        <li class="dropdown_active"><a href="#">GROUP CLASSES</a></li>
+                        <li><a href="#">ONE TO ONE CLASS</a></li>
+                        <li><a href="schedule.html">CLASS SCHEDULE</a></li>
+                    </ul>
+                </li>
+                <li class="header_dropdown">
+                    <a href="#" id="blog-toggle">
+                        <div><i class="fa-solid fa-pencil"></i><span class="header_links_hover">BLOG</span><i class="fa-solid fa-angle-down" id="blog-arrow"></i></div>
+                    </a>
+                    <ul class="dropdown-menu" id="blog-menu">
+                        <li class="dropdown_active"><a href="blog.html">BLOG GRID</a></li>
+                    </ul>
+                </li>
+                <li class="header_dropdown">
+                    <a href="#" id="pages-toggle">
+                        <div><img src="assets/header_pages_image.jpg" class="img_icon" alt="Books Image"><span class="header_links_hover">PAGES</span><i id="pages-arrow" class="fa-solid fa-angle-down"></i></div>
+                    </a>
+                    <ul class="dropdown-menu" id="pages-menu">
+                        <li class="dropdown_active"><a href="staffs.html">TEACHER</a></li>
+                        <li><a href="#">ACCOUNT</a></li>
+                        <li><a href="#">EVENTS</a></li>
+                        <li><a href="#">OUR GALLERY</a></li>
+                    </ul>
+                </li>
+                <li style="color: #0707ff;"><i class="fa-solid fa-location-dot"></i><span class="header_links_hover" onclick="scrollToTarget()">CONTACT</span></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ======================= SECTION1 ======================= -->
+    <div class="section_1_container">
+        <div class="section_1_left_part">
+            <div class="section_1_card section_1_card_1">
+                <p>our school is best</p>
+                <h2>for your child's</h2>
+                <p>prescholer for the apcation testing and endrollment process for public and private schools the city</p>
+                <div class="section_1_round_content">
+                    <div class="section_1_round">
+                        SPECIAL <br> OFFER <br> 70%
+                    </div>
+                </div>
+            </div>
+            <ul>
+                <li class="section_1_dropdown">
+                    <a href="#" id="section_1_toggle">
+                        CLASSES <i id="section_1_arrow" class="fa fa-angle-down"></i>
+                    </a>
+                    <ul id="section_1_classes_menu" class="section_1_dropdown_menu">
+                        <li><a href="#" class="section_1_active">Group Classes</a></li>
+                        <li><a href="#">One to One Class</a></li>
+                        <li><a href="schedule.html">Class Schedule</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        <div class="section_1_right_part">
+            <div class="section_1_card section_1_card_2">
+                <p>our school is best</p>
+                <h2>for your child's</h2>
+                <p>prescholer for the apcation testing and endrollment process for public and private schools the city</p>
+                <div class="section_1_round_content">
+                    <div class="section_1_round">
+                        SPECIAL <br> OFFER <br> 70%
+                    </div>
+                </div>
+            </div>
+            <div class="section_1_card section_1_card_3">
+                <p>our school is best</p>
+                <h2>for your child's</h2>
+                <p>prescholer for the apcation testing and endrollment process for public and private schools the city</p>
+                <div class="section_1_round_content">
+                    <div class="section_1_round">
+                        SPECIAL <br> OFFER <br> 70%
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================= SECTION2 ======================= -->
+    <div class="section_2_container">
+        <div class="section_2_card section_2_card_1">
+            <img src="assets/section_2_image_1.jpg" alt="Student Enrolled Image">
+            <h2>830</h2>
+            <h3>Student Enrolled</h3>
+        </div>
+        <div class="section_2_card section_2_card_2">
+            <img src="assets/kids_certified_trainer_image.jpg" alt="Certified Trainer Image">
+            <h2>26+</h2>
+            <h3>Certified Trainer</h3>
+        </div>
+        <div class="section_2_card section_2_card_3">
+            <img src="assets/yearly_success_image.jpg" alt="Rating Image">
+            <h2>100%</h2>
+            <h3>Yearly Success Rate</h3>
+        </div>
+    </div>
+
+    <!-- ======================= SECTION3 ======================= -->
+    <div class="section_3_container">
+        <h3>Our Classes</h3>
+        <h2>Most Popular Classes</h2>
+        <div class="section_3_content">
+            <div class="section_3_card">
+                <img src="assets/art_image.png" alt="Art Image">
+                <h2>Art and Color Management</h2>
+                <div class="section_3_card_profile">
+                    <img src="assets/section_3_profile_image.png" alt="Joly Smith">
+                    <div>
+                        <h3>Joly Smith</h3>
+                        <p>View Profile</p>
+                    </div>
+                    <div>
+                        <h4>$600.00</h4>
+                        <p>Per Month</p>
+                    </div>
+                </div>
+                <div class="section_3_time">
+                    <div class="section_3_time_green">
+                        <h5>24-30</h5>
+                        <p>Class Size</p>
+                    </div>
+                    <div class="section_3_time_blue">
+                        <h5>09:30-12:00</h5>
+                        <p>Class Time</p>
+                    </div>
+                    <div class="section_3_orange">
+                        <h5>06-08</h5>
+                        <p>Years Old</p>
+                    </div>
+                </div>
+            </div>
+            <div class="section_3_card">
+                <img src="assets/music_and_performance_image.png" alt="Music and Performance">
+                <h2>Music ANd Performance</h2>
+                <div class="section_3_card_profile">
+                    <img src="assets/section_3_profile_image.png" alt="Labonna">
+                    <div>
+                        <h3>Mrs.Labonna</h3>
+                        <p>View Profile</p>
+                    </div>
+                    <div>
+                        <h4>$600.00</h4>
+                        <p>Per Month</p>
+                    </div>
+                </div>
+                <div class="section_3_time">
+                    <div class="section_3_time_green">
+                        <h5>24-30</h5>
+                        <p>Class Size</p>
+                    </div>
+                    <div class="section_3_time_blue">
+                        <h5>09:30-12:00</h5>
+                        <p>Class Time</p>
+                    </div>
+                    <div class="section_3_orange">
+                        <h5>06-08</h5>
+                        <p>Years Old</p>
+                    </div>
+                </div>
+            </div>
+            <div class="section_3_card">
+                <img src="assets/history_image.png" alt="History Image">
+                <h2>Religion and History</h2>
+                <div class="section_3_card_profile">
+                    <img src="assets/section_3_profile_image.png" alt="Robort Smith">
+                    <div>
+                        <h3>Robort Smith</h3>
+                        <p>View Profile</p>
+                    </div>
+                    <div>
+                        <h4>$600.00</h4>
+                        <p>Per Month</p>
+                    </div>
+                </div>
+                <div class="section_3_time">
+                    <div class="section_3_time_green">
+                        <h5>24-30</h5>
+                        <p>Class Size</p>
+                    </div>
+                    <div class="section_3_time_blue">
+                        <h5>09:30-12:00</h5>
+                        <p>Class Time</p>
+                    </div>
+                    <div class="section_3_orange">
+                        <h5>06-08</h5>
+                        <p>Years Old</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section_3_button">
+            <button  onclick="window.location.href = 'classes.html'">Get Started Now</button>
+        </div>
+    </div>
+
+    <!-- ======================= SECTION4 ======================= -->
+    <div class="section_4_container">
+        <div class="section_4_left">
+            <h3>Our Facilities</h3>
+            <h2>EveryDay Care For Your Children</h2>
+            <p>Spend time talking, playing, or simply being with them. Even just 10-15 minutes a day of focused attention can make a huge difference.</p>
+            <div class="section_4_left_card_container">
+                <div class="section_4_left_card_container_1">
+                    <div class="section_4_left_card">
+                        <img src="assets/fun_with_games_image.jpg" alt="Fun With Games">
+                        <h3>Fun With Games</h3>
+                    </div>
+                    <div class="section_4_left_card">
+                        <img src="assets/positive_learning_image.jpg" alt="Positive Learning">
+                        <h3>Positive Learning</h3>
+                    </div>
+                    <div class="section_4_left_card">
+                        <img src="assets/colorful_classes_image.jpg" alt="Colorful Classes">
+                        <h3>Colorful Classes</h3>
+                    </div>
+                </div>
+                <div class="section_4_left_card_container_2">
+                    <div class="section_4_left_card">
+                        <img src="assets/modern_canteen_image.jpg" alt="Modern Canteen">
+                        <h3>Modern Canteen</h3>
+                    </div>
+                    <div class="section_4_left_card">
+                        <img src="assets/private_school_bus_image.jpg" alt="Private School Bus">
+                        <h3>Private School Bus</h3>
+                    </div>
+                    <div class="section_4_left_card">
+                        <img src="assets/clean_playground_img.jpg" alt="Clean Playgrounds">
+                        <h3>Clean Playgrounds</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section_4_right">
+            <img src="assets/section_4_right_image.png" alt="section_4_right_image">
+        </div>
+    </div>
+
+    <!-- ======================= SECTION5 ======================= -->
+    <div class="section_5_container">
+        <h3>Parents Say</h3>
+        <h2>What Students Parents Say</h2>
+        <div class="section_5_card_container">
+            <div class="section_5_card">
+                <div class="section_5_card_profile">
+                    <img src="assets/section_5_profile_image_1.png" alt="Angle">
+                    <h3>Angle</h3>
+                </div>
+                <p>
+                    "We’ve noticed significant progress in Emily’s reading and writing skills this year.
+                    She’s now reading at a higher level than we expected and really enjoys discussing the books she’s reading.
+                    We’re especially pleased with how Ms. Jackson encourages critical thinking during reading sessions. 
+                    However, we feel that Emily could benefit from more challenges in math. She’s grasped the concepts fairly quickly and seems ready for more advanced problems. 
+                    Perhaps more enrichment opportunities in this area would be helpful."</p>
+                <div class="section_5_stars">
+                    <i class="fa-solid fa-star" style="color: #ffe70a;"></i>
+                    <i class="fa-solid fa-star" style="color: #ffe70a;"></i>
+                    <i class="fa-solid fa-star" style="color: #ffe70a;"></i>
+                    <i class="fa-solid fa-star" style="color: #ffe70a;"></i>
+                    <i class="fa-solid fa-star" style="color: #d9d9d9;"></i>
+                </div>
+            </div>
+            <div class="section_5_card">
+                <div class="section_5_card_profile">
+                    <img src="assets/section_5_profile_image_2.png" alt="Victor">
+                    <h3>Victor</h3>
+                </div>
+                <p>
+                    "We’ve noticed significant progress in Emily’s reading and writing skills this year.
+                    She’s now reading at a higher level than we expected and really enjoys discussing the books she’s reading.
+                    We’re especially pleased with how Ms. Jackson encourages critical thinking during reading sessions. 
+                    However, we feel that Emily could benefit from more challenges in math. She’s grasped the concepts fairly quickly and seems ready for more advanced problems. 
+                    Perhaps more enrichment opportunities in this area would be helpful."
+                </p>
+                <div class="section_5_stars">
+                    <i class="fa-solid fa-star" style="color: #ffe70a;"></i>
+                    <i class="fa-solid fa-star" style="color: #ffe70a;"></i>
+                    <i class="fa-solid fa-star" style="color: #ffe70a;"></i>
+                    <i class="fa-solid fa-star" style="color: #ffe70a;"></i>
+                    <i class="fa-solid fa-star" style="color: #d9d9d9;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================= SECTION6 ======================= -->
+    <div class="section_6_container">
+        <img src="assets/before_footer_image.png" alt="before_footer_image">
+    </div>
+
+    <!-- ======================= FOOTER ======================= -->
+    <footer id="target">
+        <div class="footer_container">
+            <div class="footer_part_1">
+                <h2>About Kidoos</h2>
+                <p>Asserrtively develop team driven niche market is and revolutionary services re Synergistically
+                    paralle task n trisnsicly re intermediate best credibly.
+                </p>
+                <h4>+974 656566666565</h4>
+                <div>
+                    <i class="fa-solid fa-location-dot" style="color: #840794;"></i>
+                    <h5>Doha, Qatar</h5>
+                </div>
+                <div class="footer_part_1_links">
+                    <i class="fa-brands fa-facebook-f" style="background-color: #3b5998;"></i>
+                    <i class="fa-brands fa-twitter" style="background-color: #55acee;"></i>
+                    <i class="fa-brands fa-linkedin-in" style="background-color: #007bb5;"></i>
+                    <i class="fa-brands fa-instagram" style="background-color: #e4405f;"></i>
+                    <i class="fa-brands fa-pinterest" style="background-color: #007bb5;"></i>
+                </div>
+            </div>
+            <div class="footer_part_2">
+                <h2>Recent Blog Post</h2>
+                <div class="footer_part_2_card">
+                    <img src="assets/history_image.png" alt="Footer Image 1">
+                    <div>
+                        <p>When we think of school, the first things that ofte come to mind are the classrooms,
+                            textbookks, and the homework that never seems to end.
+                        </p>
+                        <h4>April 08, 2025</h4>
+                    </div>
+                </div>
+                <div class="footer_part_2_card">
+                    <img src="assets/art_image.png" alt="Footer Image 2">
+                    <div>
+                        <p>When we think of school, the first things that ofte come to mind are the classrooms,
+                            textbookks, and the homework that never seems to end.
+                        </p>
+                        <h4>April 08, 2025</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_part_3">
+                <h2>Sign Up For Open Day</h2>
+                <h3>Enter your email and get latest updates and offers subscribe us.</h3>
+                <button class="footer_btn_1">Email</button>
+                <div class="footer_btn_container">
+                    <button>SUBSCRIBE NOW!</button>
+                    <a href="#header_top">
+                        <i class="fa-solid fa-angle-up"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================= SCRIPT ======================= -->
+    <script src="script.js"></script>
+</body>
+</html>
